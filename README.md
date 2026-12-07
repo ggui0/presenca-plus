@@ -188,7 +188,7 @@ Não é necessário instalar o pip ou bibliotecas externas, pois o projeto utili
 Baixe ou clone o repositório:
 
 ```bash
-git clone [LINK_DO_REPOSITORIO]
+git clone https://github.com/ggui0/presenca-plus/
 ```
 
 Entre na pasta do projeto:
