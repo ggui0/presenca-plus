@@ -274,6 +274,18 @@ Os testes verificam:
 - Persistência de uma intervenção.
 - Rejeição de informações inválidas.
 
+### Resultados dos testes
+
+Os testes automatizados básicos da API foram executados com sucesso.
+
+- Total de testes: 4
+- Testes aprovados: 4
+- Testes com falha: 0
+- Tempo de execução: 0,126 segundos.
+
+Os testes verificaram a disponibilidade da API, consulta de estudantes,
+persistência de intervenções e rejeição de informações inválidas.
+
 ## 14. Regras de negócio e validações
 
 O sistema implementa as seguintes validações:
