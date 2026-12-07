@@ -317,16 +317,18 @@ Preencher com os dados reais de todos os integrantes do grupo.
 
 | Nome completo | Matrícula | Principais contribuições |
 |---|---|---|
-| [Nome completo do integrante 1] | [Matrícula] | [Descrever atividades e arquivos desenvolvidos] |
-| [Nome completo do integrante 2] | [Matrícula] | [Descrever atividades e arquivos desenvolvidos] |
-| [Nome completo do integrante 3] | [Matrícula] | [Descrever atividades e arquivos desenvolvidos] |
+| Guilherme Pietro Luna Diniz | 01576841 | Desenvolvimento da interface do dashboard, organização dos indicadores de frequência escolar e visualização dos dados estatísticos. |
+| Jenyffer Mery Gomes Andrade | 01599642 | Desenvolvimento da interface de alunos e frequência, implementação da listagem de estudantes, filtros e indicadores de presença. |
+| Luiz Vinicius Lima da Silva | 01603161 | Desenvolvimento do módulo de alertas preventivos, implementação das regras de identificação de alunos em risco e funcionalidades de acompanhamento escolar. |
+| Ronaldo de Souza Paixão Júnior | 01604034 | Desenvolvimento do back-end, criação da API para comunicação com o front-end, implementação das regras de negócio e integração com o banco de dados. |
+| Rosilene da Silva Lima | 01619051 | Desenvolvimento da área gamificada do aluno, implementação de pontos, conquistas e indicadores de progresso, além da contribuição para a documentação e os testes do sistema. |
 
 Cada integrante deve ter suas contribuições descritas de maneira objetiva, identificando as funcionalidades, arquivos ou atividades pelas quais foi responsável.
 
 ## 17. Links do projeto
 
 - **Repositório GitHub:** [INSERIR LINK]
-- **Projeto no CORETO:** [INSERIR LINK]
+- **Projeto no CORETO:** https://coreto.app.emprel.gov.br/banco-de-bo/monitoramento-da-evasao-escolar-em-tempo-real
 - **Vídeo demonstrativo:** [INSERIR LINK]
 - **Sistema publicado (Deploy):** Não realizado nesta versão.
 
