@@ -1,6 +1,6 @@
 # Presença+ — Sistema de Monitoramento Preventivo da Frequência Escolar
 
-## 1. Sobre o projeto
+## 1. Sobre o projeto:
 
 O **Presença+** é uma aplicação web acadêmica desenvolvida com o objetivo de realizar o monitoramento preventivo da frequência escolar dos estudantes, permitindo identificar situações de baixa frequência e facilitar o acompanhamento por meio de alertas e registros de intervenções.
 
@@ -10,7 +10,7 @@ O projeto foi desenvolvido como um MVP (Produto Mínimo Viável), utilizando dad
 
 **Importante:** o sistema possui finalidade exclusivamente demonstrativa e acadêmica. Não deve ser utilizado para decisões reais sobre estudantes.
 
-## 2. Problema que o sistema pretende solucionar
+## 2. Problema que o sistema pretende solucionar:
 
 A ausência de acompanhamento sistemático da frequência escolar pode dificultar a identificação antecipada de estudantes que apresentam um número elevado de faltas.
 
@@ -18,13 +18,13 @@ Quando essas informações não estão organizadas, torna-se mais difícil ident
 
 O Presença+ busca solucionar esse problema por meio da centralização das informações de frequência, identificação de situações que exigem acompanhamento e registro de intervenções.
 
-## 3. Objetivos do projeto
+## 3. Objetivos do projeto:
 
-### Objetivo geral
+### Objetivo geral:
 
 Desenvolver uma aplicação web para monitoramento preventivo da frequência escolar, facilitando a identificação de estudantes que necessitam de acompanhamento.
 
-### Objetivos específicos
+### Objetivos específicos:
 
 - Centralizar as informações de frequência dos estudantes.
 - Apresentar indicadores gerais por meio de um dashboard.
@@ -34,28 +34,28 @@ Desenvolver uma aplicação web para monitoramento preventivo da frequência esc
 - Armazenar os registros de maneira persistente em banco de dados.
 - Disponibilizar recursos de consulta e exportação de informações.
 
-## 4. Principais funcionalidades implementadas
+## 4. Principais funcionalidades implementadas:
 
-### 4.1 Dashboard
+### 4.1 Dashboard:
 
 - Apresentação de indicadores gerais de frequência.
 - Visualização demonstrativa da situação dos estudantes.
 - Organização das informações para facilitar o acompanhamento.
 
-### 4.2 Gestão de estudantes
+### 4.2 Gestão de estudantes:
 
 - Listagem geral dos estudantes cadastrados.
 - Pesquisa por estudantes.
 - Filtros para facilitar a localização dos registros.
 - Visualização das informações de frequência e situação de cada estudante.
 
-### 4.3 Central de alertas
+### 4.3 Central de alertas:
 
 - Área separada para estudantes que apresentam situação diferente de Regular.
 - Identificação de situações classificadas como Crítico ou Atenção.
 - Aplicação de regras demonstrativas para classificação da frequência.
 
-### 4.4 Registro de intervenções
+### 4.4 Registro de intervenções:
 
 - Registro de intervenções relacionadas aos estudantes.
 - Validação das informações enviadas.
@@ -63,24 +63,24 @@ Desenvolver uma aplicação web para monitoramento preventivo da frequência esc
 - Persistência das intervenções no banco de dados.
 - Atualização do status para acompanhamento quando uma intervenção é registrada em um caso crítico.
 
-### 4.5 Exportação de dados
+### 4.5 Exportação de dados:
 
 - Exportação da listagem de estudantes em formato CSV.
 
-### 4.6 Área gamificada do estudante
+### 4.6 Área gamificada do estudante:
 
 - Interface demonstrativa voltada ao estudante.
 - Apresentação de elementos de gamificação.
 - Demonstração de pontos e acompanhamento individual.
 
-### 4.7 API e monitoramento
+### 4.7 API e monitoramento:
 
 - API HTTP para comunicação entre front-end e back-end.
 - Endpoint de verificação de saúde da aplicação.
 - Validação dos dados recebidos.
 - Respostas estruturadas em JSON.
 
-## 5. Funcionalidades pendentes de implementação
+## 5. Funcionalidades pendentes de implementação:
 
 As funcionalidades abaixo não fazem parte da versão atual do MVP e representam possibilidades de evolução do projeto:
 
@@ -94,7 +94,7 @@ As funcionalidades abaixo não fazem parte da versão atual do MVP e representam
 - Publicação da aplicação em ambiente de produção.
 - Implementação de controles de segurança e privacidade adequados ao tratamento de dados de estudantes.
 
-## 6. Tecnologias, frameworks e bibliotecas utilizadas
+## 6. Tecnologias, frameworks e bibliotecas utilizadas:
 
 | Tecnologia | Aplicação no projeto |
 |---|---|
@@ -111,7 +111,7 @@ As funcionalidades abaixo não fazem parte da versão atual do MVP e representam
 
 O projeto utiliza recursos nativos do Python e do navegador, não dependendo de frameworks externos ou bibliotecas de terceiros para sua execução.
 
-## 7. Arquitetura da solução
+## 7. Arquitetura da solução:
 
 O Presença+ utiliza uma arquitetura cliente-servidor, dividida em três componentes principais:
 
@@ -124,7 +124,7 @@ Responsável pelo processamento das requisições HTTP, validação das informa�
 **Banco de dados:**
 Responsável pelo armazenamento persistente dos registros de estudantes e intervenções, utilizando SQLite.
 
-### Fluxo de funcionamento
+### Fluxo de funcionamento:
 
 1. O usuário acessa a aplicação pelo navegador.
 2. O JavaScript realiza requisições utilizando Fetch API.
@@ -134,7 +134,7 @@ Responsável pelo armazenamento persistente dos registros de estudantes e interv
 6. O servidor retorna uma resposta em JSON.
 7. O front-end atualiza as informações apresentadas na interface.
 
-### Principais endpoints da API
+### Principais endpoints da API:
 
 | Método | Endpoint | Descrição |
 |---|---|---|
@@ -144,7 +144,7 @@ Responsável pelo armazenamento persistente dos registros de estudantes e interv
 | POST | `/api/interventions` | Registra uma intervenção |
 | POST | `/api/students/{id}/follow-up` | Atualiza o acompanhamento do estudante |
 
-## 8. Estrutura de diretórios
+## 8. Estrutura de diretórios:
 
 ```text
 presenca-plus/
@@ -170,7 +170,7 @@ presenca-plus/
 - `tests/test_api.py`: testes automatizados básicos da API.
 - `README.md`: documentação do projeto.
 
-## 9. Pré-requisitos para execução
+## 9. Pré-requisitos para execução:
 
 Para executar o projeto, são necessários:
 
@@ -181,9 +181,9 @@ Para executar o projeto, são necessários:
 
 Não é necessário instalar o pip ou bibliotecas externas, pois o projeto utiliza exclusivamente a biblioteca padrão do Python.
 
-## 10. Instalação, configuração e execução
+## 10. Instalação, configuração e execução:
 
-### 10.1 Obter o projeto
+### 10.1 Obter o projeto:
 
 Baixe ou clone o repositório:
 
@@ -199,7 +199,7 @@ cd presenca-plus
 
 Caso tenha recebido o projeto em arquivo ZIP, extraia o conteúdo e abra a pasta `presenca-plus` no terminal.
 
-### 10.2 Executar a aplicação
+### 10.2 Executar a aplicação:
 
 No Windows:
 
@@ -219,7 +219,7 @@ No Linux ou macOS:
 python3 server.py
 ```
 
-### 10.3 Acessar a aplicação
+### 10.3 Acessar a aplicação:
 
 Após iniciar o servidor, abra o navegador e acesse:
 
@@ -227,7 +227,7 @@ Após iniciar o servidor, abra o navegador e acesse:
 http://127.0.0.1:8000
 ```
 
-### 10.4 Encerrar a aplicação
+### 10.4 Encerrar a aplicação:
 
 Para encerrar o servidor, volte ao terminal e pressione:
 
@@ -235,13 +235,13 @@ Para encerrar o servidor, volte ao terminal e pressione:
 Ctrl + C
 ```
 
-## 11. Configuração de variáveis de ambiente
+## 11. Configuração de variáveis de ambiente:
 
 A versão atual do Presença+ não exige variáveis de ambiente para sua execução.
 
 As configurações necessárias para iniciar a aplicação estão definidas no próprio projeto.
 
-## 12. Banco de dados e persistência
+## 12. Banco de dados e persistência:
 
 O projeto utiliza SQLite para armazenar os registros da aplicação.
 
@@ -255,7 +255,7 @@ Os registros permanecem armazenados mesmo após o encerramento e a reinicializa�
 
 Para reiniciar a base de demonstração, encerre o servidor e remova o arquivo `presenca_plus.db`. Um novo banco será criado na próxima execução.
 
-## 13. Testes automatizados
+## 13. Testes automatizados:
 
 O projeto possui testes automatizados básicos utilizando a biblioteca `unittest` do Python.
 
@@ -274,7 +274,7 @@ Os testes verificam:
 - Persistência de uma intervenção.
 - Rejeição de informações inválidas.
 
-### Resultados dos testes
+### Resultados dos testes:
 
 Os testes automatizados básicos da API foram executados com sucesso.
 
@@ -286,7 +286,7 @@ Os testes automatizados básicos da API foram executados com sucesso.
 Os testes verificaram a disponibilidade da API, consulta de estudantes,
 persistência de intervenções e rejeição de informações inválidas.
 
-## 14. Regras de negócio e validações
+## 14. Regras de negócio e validações:
 
 O sistema implementa as seguintes validações:
 
