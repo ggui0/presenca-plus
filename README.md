@@ -301,7 +301,7 @@ O sistema implementa as seguintes validações:
 
 As classificações de frequência são demonstrativas e não representam um modelo preditivo validado.
 
-## 15. Segurança, privacidade e limitações
+## 15. Segurança, privacidade e limitações:
 
 O Presença+ é um MVP acadêmico e utiliza exclusivamente dados fictícios.
 
@@ -311,7 +311,7 @@ Por envolver uma proposta relacionada a estudantes, uma futura implantação dev
 
 Os alertas possuem caráter preventivo e demonstrativo. Não devem ser utilizados isoladamente para classificar, punir ou tomar decisões sobre estudantes.
 
-## 16. Equipe de desenvolvimento e contribuições
+## 16. Equipe de desenvolvimento e contribuições:
 
 Preencher com os dados reais de todos os integrantes do grupo.
 
@@ -325,7 +325,7 @@ Preencher com os dados reais de todos os integrantes do grupo.
 
 Cada integrante deve ter suas contribuições descritas de maneira objetiva, identificando as funcionalidades, arquivos ou atividades pelas quais foi responsável.
 
-## 17. Links do projeto
+## 17. Links do projeto:
 
 - **Repositório GitHub:** [INSERIR LINK]
 - **Projeto no CORETO:** https://coreto.app.emprel.gov.br/banco-de-bo/monitoramento-da-evasao-escolar-em-tempo-real
@@ -334,7 +334,7 @@ Cada integrante deve ter suas contribuições descritas de maneira objetiva, ide
 
 Caso o sistema seja publicado posteriormente, substituir a informação acima pelo endereço de acesso.
 
-## 18. Considerações finais
+## 18. Considerações finais:
 
 O Presença+ apresenta uma solução inicial para o monitoramento preventivo da frequência escolar, demonstrando como a organização dos dados, a utilização de indicadores e o registro de intervenções podem contribuir para o acompanhamento dos estudantes.
 
