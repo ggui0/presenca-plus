@@ -340,4 +340,4 @@ O Presença+ apresenta uma solução inicial para o monitoramento preventivo da 
 
 A aplicação foi desenvolvida como MVP, contemplando interface web, API HTTP, persistência em banco de dados e testes automatizados básicos.
 
-O projeto poderá receber novas funcionalidades e melhorias de segurança, autenticação e integração em versões futuras.
+O projeto poderá receber novas funcionalidades e melhorias de segurança, autenticação e integração em versões futuras, para fins de aprimoramento da aplicação.
