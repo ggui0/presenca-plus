@@ -8,7 +8,7 @@ O sistema apresenta indicadores em um dashboard, disponibiliza uma listagem gera
 
 O projeto foi desenvolvido como um MVP (Produto Mínimo Viável), utilizando dados fictícios para demonstração das funcionalidades.
 
-**Importante:** o sistema possui finalidade exclusivamente demonstrativa e acadêmica. Não deve ser utilizado para decisões reais sobre estudantes.
+**Importante!:** o sistema possui finalidade exclusivamente demonstrativa e acadêmica. Não deve ser utilizado para decisões reais sobre estudantes.
 
 ## 2. Problema que o sistema pretende solucionar:
 
