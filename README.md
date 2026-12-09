@@ -327,9 +327,9 @@ Cada integrante deve ter suas contribuições descritas de maneira objetiva, ide
 
 ## 17. Links do projeto:
 
-- **Repositório GitHub:** [INSERIR LINK]
+- **Repositório GitHub:** https://github.com/ggui0/presenca-plus
 - **Projeto no CORETO:** https://coreto.app.emprel.gov.br/banco-de-bo/monitoramento-da-evasao-escolar-em-tempo-real
-- **Vídeo demonstrativo:** [INSERIR LINK]
+- **Vídeo demonstrativo:** Enviado via teams
 - **Sistema publicado (Deploy):** Não realizado nesta versão.
 
 Caso o sistema seja publicado posteriormente, substituir a informação acima pelo endereço de acesso.
